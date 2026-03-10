@@ -110,6 +110,9 @@ Les informations stockées pour chaque étudiant comprennent :
 
 ![WhatsApp Image 2026-03-10 at 20 17 28](https://github.com/user-attachments/assets/ca5f398f-3023-4201-aeeb-b502ffe186cd)
 
+<img width="453" height="126" alt="image" src="https://github.com/user-attachments/assets/e6a89162-1fb0-4af3-bd8f-00db610bd673" />
+
+
 
 Ces données permettent de vérifier le fonctionnement des différentes opérations de consultation et de manipulation des étudiants.
 
